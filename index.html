@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Linia premium: wizytówki, ulotki i kalendarze | Czernecki</title>
+<meta name="description" content="Projekt wstępny materiałów firmowych stolarni Czernecki: wizytówki, ulotki, kalendarze 2027 i dodatki premium.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/ikona.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/ikona-180.png">
+<link rel="stylesheet" href="assets/fonty.css">
+<style>
+:root{
+  --tlo:#110c08;--linia:rgba(242,223,166,.14);
+  --zloto:linear-gradient(100deg,#a8803a 0%,#f1dea4 26%,#c9a254 50%,#f8ecc6 72%,#a47c36 100%);
+  --z1:#c9a254;--z2:#f2dfa6;--krem:#f7ebc6;--tekst:#e8dcc2;--szary:#a79679;--ciemny-szary:#8d7d62;
+  --serif:"Fraunces",Georgia,serif;--sans:"Archivo",system-ui,sans-serif;
+  --cien:0 1px 1px rgba(0,0,0,.35),0 8px 16px rgba(0,0,0,.35),0 24px 48px rgba(0,0,0,.45);
+  --szum:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;background:var(--tlo);color:var(--tekst);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4,h5{font-family:var(--serif);font-weight:400;line-height:1.08;margin:0;color:var(--krem);font-variation-settings:"opsz" 144,"SOFT" 0,"WONK" 0}
+em,.zl{font-style:italic;background:var(--zloto);-webkit-background-clip:text;background-clip:text;color:transparent}
+.zl{font-style:normal}
+
+/* naglowek */
+.naglowek{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:28px;padding:14px clamp(16px,4vw,48px);background:rgba(17,12,8,.84);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linia)}
+.logo img{height:28px;width:auto}
+.naglowek nav{display:flex;gap:24px;margin-left:auto;font-size:14px;letter-spacing:.04em}
+.naglowek nav a{text-decoration:none;opacity:.85}
+.naglowek nav a:hover{opacity:1;color:var(--z2)}
+.plakietka{font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:6px 11px;border:1px solid rgba(201,162,84,.5);border-radius:999px;color:var(--z2);white-space:nowrap}
+@media (max-width:760px){.naglowek nav{display:none}.plakietka{margin-left:auto}}
+
+/* uklad */
+.sekcja{padding:clamp(64px,9vw,120px) clamp(16px,4vw,48px);max-width:1280px;margin:0 auto}
+.sekcja+.sekcja{border-top:1px solid var(--linia)}
+.kicker{display:flex;align-items:center;gap:12px;margin:0 0 16px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--z1)}
+.kicker::before{content:"";width:34px;height:1px;background:var(--zloto)}
+h2{font-size:clamp(34px,4.6vw,58px);font-weight:300}
+.lead{font-size:clamp(16px,1.4vw,18px);color:var(--szary);max-width:660px;margin:18px 0 0}
+.sekcja-glowa{margin-bottom:clamp(36px,5vw,64px)}
+.opis h3{font-size:24px;margin-bottom:6px}
+.opis p{margin:0;color:var(--szary);font-size:15px}
+.spec{font-size:12px!important;letter-spacing:.05em;color:var(--ciemny-szary)!important;margin-top:10px!important}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(28px,4vw,64px);align-items:center;max-width:1280px;margin:0 auto;padding:clamp(40px,6vw,88px) clamp(16px,4vw,48px)}
+.hero h1{font-size:clamp(42px,6vw,80px);font-weight:300}
+.przyciski{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;padding:14px 22px;border-radius:4px;text-decoration:none;font-weight:600;font-size:15px;letter-spacing:.02em}
+.btn-zloty{background:var(--zloto);color:#1a1208;box-shadow:0 10px 30px rgba(201,162,84,.22)}
+.btn-ramka{border:1px solid rgba(242,223,166,.4);color:var(--krem)}
+.btn-ramka:hover{border-color:var(--z2)}
+.hero-lista{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;padding:0;margin:32px 0 0;font-size:14px;color:var(--szary)}
+.hero-lista li::before{content:"";display:inline-block;width:6px;height:6px;margin-right:9px;vertical-align:2px;background:var(--zloto);transform:rotate(45deg)}
+.hero-scena{position:relative;aspect-ratio:1/1;border-radius:6px;overflow:hidden;background:#1a120b url(assets/img/tekstura-dab-wedzony.webp) center/cover;box-shadow:inset 0 0 140px rgba(0,0,0,.9),0 30px 80px rgba(0,0,0,.5)}
+.hero-scena::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 58% 30%,rgba(255,214,140,.2),transparent 58%),linear-gradient(180deg,rgba(0,0,0,.15),rgba(0,0,0,.55))}
+.hero-scena>*{position:absolute!important}
+.hero-scena .hs-kal{width:44%;right:7%;top:7%;transform:rotate(4deg);z-index:1}
+.hero-scena .hs-a5{width:39%;left:6%;top:10%;transform:rotate(-8deg);z-index:2}
+.hero-scena .hs-wiz1{width:41%;left:12%;bottom:8%;transform:rotate(-13deg);z-index:4}
+.hero-scena .hs-wiz2{width:37%;right:7%;bottom:12%;transform:rotate(9deg);z-index:3}
+@media (max-width:900px){.hero{grid-template-columns:1fr}}
+
+/* wizytowki */
+.karty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+@media (max-width:900px){.karty{grid-template-columns:1fr;max-width:520px;margin:0 auto}}
+.blok{display:flex;flex-direction:column;gap:18px}
+.blat{position:relative;border-radius:6px;padding:15% 11%;background:#17110b url(assets/img/tekstura-dab-wedzony.webp) center/cover;box-shadow:inset 0 0 90px rgba(0,0,0,.75)}
+.blat-jasny{background:#cbbfa9;box-shadow:inset 0 0 90px rgba(80,60,30,.35)}
+.blat-jasny::before{content:"";position:absolute;inset:0;background:var(--szum);opacity:.25;border-radius:inherit}
+.karta{all:unset;position:relative;display:block;box-sizing:border-box;width:100%;aspect-ratio:85/55;perspective:1400px;cursor:pointer;container-type:inline-size;-webkit-tap-highlight-color:transparent}
+.karta:focus-visible{outline:2px solid var(--z2);outline-offset:6px;border-radius:4px}
+.wnetrze{position:relative;display:block;width:100%;height:100%;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+@media (hover:hover){.blat .karta:hover .wnetrze{transform:rotateY(180deg)}}
+.karta.odwrocona .wnetrze{transform:rotateY(180deg)}
+.strona{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;border-radius:2.4cqw;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;box-shadow:var(--cien)}
+.strona.tyl{transform:rotateY(180deg)}
+.strona::after{content:"";position:absolute;inset:0;background:var(--szum);opacity:.16;mix-blend-mode:overlay;pointer-events:none}
+.tyl-uklad{position:absolute;inset:0;padding:8cqw 8.5cqw;display:flex;flex-direction:column;justify-content:space-between;text-align:left}
+.osoba{display:block;font-family:var(--serif);font-size:7.6cqw;line-height:1.05;font-variation-settings:"opsz" 60}
+.rola{display:block;font-size:3cqw;letter-spacing:.2em;text-transform:uppercase;margin-top:1.8cqw}
+.kontakt{display:block;font-size:3.5cqw;line-height:1.6}
+.kontakt b{font-weight:600}
+.tyl-znak{position:absolute;right:8cqw;top:8cqw;width:8.5cqw;height:auto}
+/* czarna */
+.czarna .strona{background:#0f0b08 radial-gradient(circle at 28% 18%,rgba(255,255,255,.06),transparent 62%)}
+.czarna .przod{align-items:center}
+.czarna .przod::before{content:"";position:absolute;inset:4.6cqw;border:.25cqw solid;border-image:var(--zloto) 1;opacity:.7}
+.czarna .przod img{width:68%}
+.czarna .osoba{background:var(--zloto);-webkit-background-clip:text;background-clip:text;color:transparent}
+.czarna .rola{color:#c9a254}
+.czarna .kontakt{color:#e9dcc2}
+.czarna .tyl-znak{fill:url(#gz)}
+/* dab */
+.dab .strona{background:#b58a5a url(assets/img/tekstura-dab.webp) center/cover}
+.dab .strona::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,240,210,.2),transparent 42%,rgba(0,0,0,.14))}
+.dab .przod{align-items:center;gap:4cqw}
+.cien-grawer{display:block;position:relative;filter:drop-shadow(0 .2cqw 0 rgba(255,236,205,.45))}
+.grawer-logo{display:block;aspect-ratio:586.3/100;background:rgba(60,35,14,.86);-webkit-mask:url(assets/logo-czernecki.svg) center/contain no-repeat;mask:url(assets/logo-czernecki.svg) center/contain no-repeat}
+.dab .przod .cien-grawer{width:66%}
+.grawer{position:relative;color:rgba(60,35,14,.86);text-shadow:0 .2cqw 0 rgba(255,236,205,.42)}
+.dab .podtytul{font-size:3cqw;letter-spacing:.32em;text-transform:uppercase}
+.dab .tyl-znak{fill:rgba(60,35,14,.86);filter:drop-shadow(0 .2cqw 0 rgba(255,236,205,.45))}
+/* kremowa */
+.krem .strona{background:#f2e9d8}
+.krem .strona::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:.65cqw;background:var(--zloto);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.krem .przod{align-items:center;gap:4.4cqw}
+.tloczenie{display:block;filter:drop-shadow(-.22cqw -.22cqw 0 rgba(255,255,255,.95)) drop-shadow(.3cqw .3cqw .25cqw rgba(110,78,34,.38))}
+.tloczenie span{display:block;width:21cqw;aspect-ratio:91/100;background:#f0e6d3;-webkit-mask:url(assets/znak-czernecki.svg) center/contain no-repeat;mask:url(assets/znak-czernecki.svg) center/contain no-repeat}
+.krem .przod img{width:44%}
+.krem .osoba{color:#3b2a16}
+.krem .rola{color:#9a7535}
+.krem .kontakt{color:#4a3720}
+.krem .tyl-znak{fill:url(#gzc)}
+
+/* ulotki */
+.ulotki{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start}
+@media (max-width:980px){.ulotki{grid-template-columns:1fr}}
+.a5-para{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:9% 7% 11%;border-radius:6px;background:#2a2119 url(assets/img/tekstura-dab-wedzony.webp) center/cover;box-shadow:inset 0 0 110px rgba(0,0,0,.75)}
+.a5{position:relative;aspect-ratio:148/210;container-type:inline-size;overflow:hidden;border-radius:4px;box-shadow:var(--cien);background:#120d09}
+.a5-para .a5:first-child{transform:rotate(-3deg)}
+.a5-para .a5:last-child{transform:rotate(2.5deg) translateY(5%)}
+.a5::after{content:"";position:absolute;inset:0;background:var(--szum);opacity:.12;mix-blend-mode:overlay;pointer-events:none;z-index:5}
+.a5-foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.a5.przod::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(10,7,4,.6) 0%,rgba(10,7,4,0) 26%,rgba(10,7,4,.15) 46%,rgba(10,7,4,.93) 76%)}
+.a5-tresc{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;padding:8cqw 8cqw 7cqw}
+.a5-logo{width:50%}
+.a5-kicker{font-size:2.8cqw;letter-spacing:.2em;text-transform:uppercase;color:#c9a254;margin:auto 0 2.6cqw}
+.a5 h3{font-size:10.4cqw;font-weight:300}
+.a5 ul{list-style:none;padding:0;margin:4cqw 0 0;font-size:3.6cqw;color:#efe3c8}
+.a5 li{position:relative;padding-left:4.6cqw;margin:1.1cqw 0}
+.a5 li::before{content:"";position:absolute;left:0;top:1.7cqw;width:1.8cqw;height:1.8cqw;background:var(--zloto);transform:rotate(45deg)}
+.a5-stopka{display:flex;justify-content:space-between;align-items:center;gap:3cqw;margin-top:5cqw;padding-top:4cqw;border-top:.2cqw solid rgba(201,162,84,.45)}
+.a5-tel{font-family:var(--serif);font-size:6.2cqw;line-height:1}
+.odznaka{font-size:2.5cqw;letter-spacing:.12em;text-transform:uppercase;border:.2cqw solid rgba(201,162,84,.6);padding:1.3cqw 2.2cqw;border-radius:99px;color:#f2dfa6;white-space:nowrap}
+.a5.tyl{background:#15100b}
+.a5-wew{position:absolute;inset:0;display:flex;flex-direction:column;gap:3.6cqw;padding:7cqw}
+.a5.tyl h4{font-size:7cqw;font-weight:300}
+.a5-siatka{display:grid;grid-template-columns:1fr 1fr;gap:2.8cqw}
+.a5-siatka figure{margin:0}
+.a5-siatka img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:.6cqw}
+.a5-siatka figcaption{display:flex;justify-content:space-between;gap:1cqw;margin-top:1.2cqw;font-size:2.8cqw;color:#e9dcc2}
+.a5-siatka figcaption b{font-weight:600;color:#f2dfa6;white-space:nowrap}
+.kroki{display:grid;grid-template-columns:repeat(4,1fr);gap:1.6cqw;font-size:2.4cqw;line-height:1.3;color:#cbb994;text-align:center}
+.kroki span{display:block;font-family:var(--serif);font-size:5.2cqw;line-height:1.1;color:#c9a254}
+.a5-kontakt{display:flex;gap:4cqw;align-items:center;margin-top:auto;padding-top:4cqw;border-top:.2cqw solid rgba(201,162,84,.35);font-size:3cqw;line-height:1.5;color:#e9dcc2}
+.a5-kontakt .a5-tel{display:block;font-size:5.6cqw;margin-bottom:1cqw}
+.qr{flex:none;width:18cqw;aspect-ratio:1;padding:1.5cqw;border-radius:.6cqw;background:#f7ebc6}
+.qr svg{display:block;width:100%;height:100%}
+.dl{display:flex;justify-content:center;padding:10% 5% 12%;border-radius:6px;perspective:1600px;background:#cbbfa9;box-shadow:inset 0 0 90px rgba(80,60,30,.35);position:relative}
+.dl::before{content:"";position:absolute;inset:0;background:var(--szum);opacity:.25;border-radius:inherit}
+.dl-panel{position:relative;width:31%;aspect-ratio:99/210;container-type:inline-size;overflow:hidden;background:#f4ecdc;color:#3b2a16;box-shadow:0 2px 4px rgba(0,0,0,.2),0 18px 30px rgba(0,0,0,.25)}
+.dl-wew{position:absolute;inset:0;display:flex;flex-direction:column;gap:5cqw;padding:9cqw 8cqw}
+.dl-panel:nth-child(1){transform:rotateY(24deg);transform-origin:right center}
+.dl-panel:nth-child(3){transform:rotateY(-24deg);transform-origin:left center}
+.dl-panel:nth-child(1)::after,.dl-panel:nth-child(3)::after{content:"";position:absolute;inset:0;pointer-events:none}
+.dl-panel:nth-child(1)::after{background:linear-gradient(90deg,rgba(0,0,0,.02),rgba(0,0,0,.12))}
+.dl-panel:nth-child(3)::after{background:linear-gradient(90deg,rgba(0,0,0,.14),rgba(0,0,0,.03))}
+.dl-panel h4{font-size:11cqw;font-weight:300;color:#2c1e0e;line-height:1.02}
+.dl-panel h4 em{background:linear-gradient(100deg,#6f5120,#b28a3f 30%,#8a682a 55%,#c09a4c 75%,#6a4c1c);-webkit-background-clip:text;background-clip:text}
+.dl-panel img:not(.dl-logo){width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:1cqw}
+.krok{display:grid;grid-template-columns:11cqw 1fr;gap:3cqw;align-items:start}
+.krok b{font-family:var(--serif);font-weight:400;font-size:11cqw;line-height:.9;color:#b28a3f}
+.krok strong{display:block;font-size:5.4cqw;line-height:1.2;color:#2c1e0e}
+.krok span{display:block;font-size:4.4cqw;line-height:1.4;color:#6b5434;margin-top:1cqw}
+.dl-kontakt{margin-top:auto;font-size:4.4cqw;line-height:1.5;color:#4a3720;border-top:.4cqw solid #c9a254;padding-top:4cqw}
+.dl-kontakt .a5-tel{display:block;font-size:8cqw;color:#2c1e0e;-webkit-text-fill-color:#2c1e0e}
+.dl-logo{width:72%}
+.ulotki .blok+.blok{margin-top:0}
+
+/* kalendarze */
+.kalendarze{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);align-items:start}
+@media (max-width:980px){.kalendarze{grid-template-columns:1fr;max-width:460px;margin:0 auto}}
+.sciana{position:relative;padding:15% 10% 10%;border-radius:6px;background:#d3cabb radial-gradient(ellipse at 50% 0%,rgba(255,250,235,.55),transparent 70%)}
+.sciana::before{content:"";position:absolute;inset:0;background:var(--szum);opacity:.3;border-radius:inherit}
+.kal{position:relative;margin:0;aspect-ratio:297/420;container-type:inline-size;background:#15100b;box-shadow:0 2px 3px rgba(0,0,0,.25),0 18px 30px rgba(0,0,0,.33),0 40px 60px rgba(0,0,0,.2)}
+.kal::before{content:"";position:absolute;left:50%;top:-10.5cqw;z-index:4;width:2.6cqw;height:2.6cqw;margin-left:-1.3cqw;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f2f2f2,#8a8a8a 60%,#4a4a4a);box-shadow:0 .6cqw 1cqw rgba(0,0,0,.35)}
+.kal::after{content:"";position:absolute;left:50%;top:-9.6cqw;z-index:3;width:20cqw;height:9.6cqw;margin-left:-10cqw;border:.45cqw solid #3b3b3b;border-bottom:0;border-radius:50% 50% 0 0/100% 100% 0 0}
+.kal.bez-haka::before,.kal.bez-haka::after{display:none}
+.spirala{position:absolute;left:5%;right:5%;top:-1.7cqw;height:4.2cqw;z-index:3;border-radius:1cqw;background:repeating-linear-gradient(90deg,transparent 0 1.1cqw,#1c1c1c 1.1cqw 1.45cqw,#a3a3a3 1.45cqw 1.85cqw,#1c1c1c 1.85cqw 2.2cqw,transparent 2.2cqw 3.2cqw);filter:drop-shadow(0 .4cqw .3cqw rgba(0,0,0,.45))}
+.kal-foto{position:absolute;left:4.5%;top:5%;width:91%;height:58%;object-fit:cover}
+.ai{position:absolute;right:6.5%;top:6.5%;z-index:2;font-size:2.3cqw;letter-spacing:.14em;text-transform:uppercase;background:rgba(0,0,0,.55);color:#f2dfa6;padding:.8cqw 1.8cqw;border-radius:99px}
+.kal-dol{position:absolute;left:6%;right:6%;top:66%;display:grid;grid-template-columns:33% 1fr;gap:5%;align-items:start}
+.kal-mies b{display:block;font-family:var(--serif);font-weight:400;font-size:8.2cqw;line-height:1;background:var(--zloto);-webkit-background-clip:text;background-clip:text;color:transparent;font-variation-settings:"opsz" 144}
+.kal-mies span{display:block;font-size:3.2cqw;letter-spacing:.32em;color:#a79679;margin-top:1.8cqw}
+.kal-mies small{display:block;font-size:2.5cqw;line-height:1.4;color:#8d7d62;margin-top:3.4cqw}
+.dni-tyg,.dni{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}
+.dni-tyg i{font-style:normal;font-size:2.2cqw;letter-spacing:.06em;text-transform:uppercase;color:#8d7d62;padding-bottom:1.2cqw;margin-bottom:1cqw;border-bottom:.15cqw solid rgba(201,162,84,.3)}
+.dni i{font-style:normal;font-size:3.2cqw;line-height:1.5;color:#e9dcc2;font-variant-numeric:tabular-nums}
+.dni i.nd{color:#d9b569}
+.dni i.sw{color:#e8c77a;font-weight:700}
+.kal-stopka{position:absolute;left:6%;right:6%;bottom:3.4%;display:flex;justify-content:space-between;align-items:center;gap:2cqw;padding-top:2.4cqw;border-top:.15cqw solid rgba(201,162,84,.3);font-size:2.4cqw;color:#a79679}
+.kal-stopka img{height:3.4cqw;width:auto}
+.miniatury{display:flex;gap:10px}
+.mini{all:unset;box-sizing:border-box;flex:1;display:flex;align-items:center;gap:10px;padding:6px 10px 6px 6px;border:1px solid var(--linia);border-radius:6px;cursor:pointer;font-size:13px;color:var(--szary)}
+.mini img{width:42px;height:52px;object-fit:cover;border-radius:3px}
+.mini:hover{border-color:rgba(201,162,84,.45)}
+.mini[aria-pressed="true"]{border-color:rgba(201,162,84,.75);color:var(--krem);background:rgba(201,162,84,.08)}
+.mini:focus-visible{outline:2px solid var(--z2);outline-offset:2px}
+.kal-uwaga{margin-top:28px;font-size:13px;color:var(--ciemny-szary)}
+
+/* extra */
+.extra-siatka{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(18px,2.4vw,30px)}
+.extra{grid-column:span 2;display:flex;flex-direction:column;border:1px solid var(--linia);border-radius:8px;overflow:hidden;background:linear-gradient(180deg,#1a130c,#130e09)}
+.extra.szeroka{grid-column:span 3}
+@media (max-width:980px){.extra,.extra.szeroka{grid-column:span 3}}
+@media (max-width:640px){.extra,.extra.szeroka{grid-column:span 6}}
+.scena{position:relative;aspect-ratio:4/3;overflow:hidden;background:#1c140d url(assets/img/tekstura-dab-wedzony.webp) center/cover}
+.scena::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 28%,rgba(255,214,140,.16),transparent 62%),linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.55))}
+.scena>*{position:absolute}
+.scena-dab{background:#b88d5c url(assets/img/tekstura-dab.webp) center/cover}
+.scena-dab::before{background:radial-gradient(ellipse at 50% 35%,rgba(255,240,210,.18),transparent 65%),linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.28))}
+.extra .opis{padding:20px 22px 24px}
+/* paszport */
+.paszport{left:4%;top:20%;z-index:2;width:27%;aspect-ratio:125/176;container-type:inline-size;transform:rotate(-7deg);overflow:hidden;background:#1f160e;border-radius:3px 9px 9px 3px;box-shadow:var(--cien)}
+.psz-wew{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6cqw;text-align:center}
+.paszport::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.5),rgba(255,255,255,.07) 6%,transparent 13%),var(--szum);opacity:.95}
+.paszport .znak{position:relative;width:26cqw;height:auto;fill:url(#gz)}
+.paszport b{position:relative;font-family:var(--serif);font-weight:400;font-size:12.5cqw;line-height:1.04;background:var(--zloto);-webkit-background-clip:text;background-clip:text;color:transparent}
+.paszport span{position:relative;font-size:5.4cqw;letter-spacing:.2em;color:#c9a254}
+.otwarty{right:3%;top:50%;z-index:1;width:64%;aspect-ratio:250/176;container-type:inline-size;transform:translateY(-50%) rotate(4deg);display:grid;grid-template-columns:1fr 1fr;box-shadow:var(--cien)}
+.str{position:relative;padding:6cqw 5cqw;font-size:2.5cqw;line-height:1.5;color:#3b2a16}
+.str.lewa{background:linear-gradient(90deg,#f3ebdb 82%,#e0d3ba)}
+.str.prawa{background:linear-gradient(90deg,#dccfb4,#f3ebdb 18%)}
+.str h5{font-size:4.2cqw;margin:0 0 3cqw;color:#5a4120}
+.str dl{display:grid;grid-template-columns:auto 1fr;gap:.8cqw 2.4cqw;margin:0}
+.str dt{color:#8a6a3a}
+.str dd{margin:0;font-weight:600}
+.str ul{margin:0;padding-left:3.4cqw}
+.podpis{font-family:var(--serif);font-style:italic;font-size:4.6cqw;color:#2c1e0e;margin-top:3.6cqw;padding-top:1.2cqw;border-top:.2cqw solid #b49a6a}
+/* tabliczka */
+.tabliczka{left:18%;top:36%;z-index:1;width:64%;aspect-ratio:3/1;container-type:inline-size;border-radius:8px;background:repeating-linear-gradient(90deg,rgba(255,255,255,.07) 0 .3cqw,rgba(0,0,0,.05) .3cqw .7cqw),linear-gradient(100deg,#8a682a,#e8d29a 28%,#b48d42 52%,#f2dfa6 74%,#8a682a);box-shadow:0 2px 3px rgba(0,0,0,.35),0 10px 18px rgba(0,0,0,.32),inset 0 1px 1px rgba(255,255,255,.5),inset 0 -1px 2px rgba(0,0,0,.25)}
+.tab-wew{position:absolute;inset:0;display:flex;align-items:center;gap:5cqw;padding:0 8cqw}
+.tabliczka i{position:absolute;width:3.2cqw;height:3.2cqw;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3cf,#9c7a3a 55%,#5b4218);box-shadow:inset 0 0 .3cqw rgba(0,0,0,.5)}
+.tabliczka i::after{content:"";position:absolute;left:18%;right:18%;top:45%;height:10%;background:rgba(60,40,10,.75);transform:rotate(35deg)}
+.tabliczka i:nth-of-type(1){left:2.4cqw;top:2.4cqw}.tabliczka i:nth-of-type(2){right:2.4cqw;top:2.4cqw}
+.tabliczka i:nth-of-type(3){left:2.4cqw;bottom:2.4cqw}.tabliczka i:nth-of-type(4){right:2.4cqw;bottom:2.4cqw}
+.tabliczka .znak{flex:none;width:12cqw;height:auto;fill:rgba(70,48,16,.88);filter:drop-shadow(0 .25cqw 0 rgba(255,245,215,.6))}
+.tabliczka b{display:block;font-family:var(--serif);font-weight:500;font-size:8.6cqw;letter-spacing:.14em;line-height:1;color:rgba(70,48,16,.9);text-shadow:0 .25cqw 0 rgba(255,245,215,.6)}
+.tabliczka small{display:block;margin-top:1.8cqw;font-size:2.7cqw;letter-spacing:.12em;white-space:nowrap;text-transform:uppercase;color:rgba(70,48,16,.88);text-shadow:0 .2cqw 0 rgba(255,245,215,.55)}
+/* bon */
+.koperta{left:8%;top:34%;z-index:1;width:60%;aspect-ratio:3/2;background:#efe5d2;border-radius:.6%;box-shadow:var(--cien)}
+.koperta::before{content:"";position:absolute;left:0;right:0;bottom:100%;height:58%;background:linear-gradient(180deg,#a8803a,#f1dea4 45%,#c9a254);clip-path:polygon(0 100%,50% 0,100% 100%)}
+.koperta::after{content:"";position:absolute;inset:0;background:linear-gradient(155deg,transparent 49.6%,rgba(0,0,0,.08) 50%,transparent 50.4%),linear-gradient(25deg,transparent 49.6%,rgba(0,0,0,.08) 50%,transparent 50.4%)}
+.bon{right:7%;top:15%;z-index:2;width:54%;aspect-ratio:85/55;container-type:inline-size;transform:rotate(-7deg);background:#0f0b08;border-radius:10px;box-shadow:var(--cien);overflow:hidden}
+.bon-wew{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:1.6cqw;padding:0 8cqw}
+.bon-wew::before{content:"";position:absolute;inset:4.4cqw;border:.25cqw solid;border-image:var(--zloto) 1;opacity:.65}
+.bon-wew>*{position:relative}
+.bon .kick{font-size:3.4cqw;letter-spacing:.24em;text-transform:uppercase;color:#c9a254}
+.bon b{font-family:var(--serif);font-weight:400;font-size:8.6cqw;line-height:1.05;color:#f7ebc6}
+.bon .wartosc{font-family:var(--serif);font-size:13cqw;line-height:1}
+.bon .dla{font-size:3cqw;color:#a79679;letter-spacing:.06em}
+/* wzornik */
+.skrzynka{left:11%;top:17%;z-index:1;width:78%;aspect-ratio:2/1.2;container-type:inline-size;border-radius:8px;background:#5b3f25 url(assets/img/tekstura-dab-wedzony.webp) center/cover;box-shadow:inset 0 0 0 5px rgba(0,0,0,.18),inset 0 8px 14px rgba(0,0,0,.6),var(--cien)}
+.skr-wew{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:auto 1fr;gap:2.6cqw;padding:3.6cqw 4cqw 4cqw}
+.skrzynka .naz{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:2.4cqw;font-size:2.8cqw;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,236,200,.82)}
+.skrzynka .naz svg{width:3.6cqw;height:auto;fill:url(#gz)}
+.probka{position:relative;border-radius:.8cqw;overflow:hidden;box-shadow:0 1cqw 1.4cqw rgba(0,0,0,.5),inset 0 .3cqw .3cqw rgba(255,255,255,.25)}
+.probka::before{content:"";position:absolute;inset:0;background:url(assets/img/tekstura-dab.webp) center/320%}
+.probka.p2::before{filter:sepia(.4) saturate(1.6) brightness(1.03);background-position:20% 40%}
+.probka.p3::before{filter:sepia(.45) saturate(1.25) brightness(.6) hue-rotate(-6deg);background-position:70% 20%}
+.probka.p4::before{filter:grayscale(.65) brightness(.27) contrast(1.25);background-position:40% 80%}
+.probka span{position:absolute;left:0;right:0;bottom:7%;text-align:center;font-size:2.3cqw;line-height:1.2;letter-spacing:.04em;color:rgba(255,246,224,.94);text-shadow:0 .2cqw .4cqw rgba(0,0,0,.75)}
+/* biurkowy */
+.biurkowy{left:13%;top:20%;z-index:1;width:74%;container-type:inline-size}
+.kartka{position:relative;display:grid;grid-template-columns:42% 1fr;aspect-ratio:21/10;margin:0 4cqw -3.4cqw;background:#15100b;box-shadow:0 1cqw 2cqw rgba(0,0,0,.4);transform:perspective(900px) rotateX(5deg);transform-origin:bottom}
+.kartka>img{width:100%;height:100%;object-fit:cover}
+.kartka-dol{padding:3cqw 3.6cqw}
+.kartka-dol b{display:block;margin-bottom:1.2cqw;font-family:var(--serif);font-weight:400;font-size:4.6cqw;background:var(--zloto);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mala .dni-tyg i{font-size:1.45cqw;padding-bottom:.6cqw;margin-bottom:.6cqw}
+.mala .dni i{font-size:1.9cqw;line-height:1.7}
+.podstawka{position:relative;display:grid;place-items:center;height:9cqw;border-radius:1cqw;background:#b58a5a url(assets/img/tekstura-dab.webp) center/cover;box-shadow:inset 0 .6cqw .6cqw rgba(255,240,210,.28),inset 0 -1cqw 1.4cqw rgba(0,0,0,.35),0 2cqw 3cqw rgba(0,0,0,.5)}
+.podstawka .cien-grawer{width:30%}
+
+/* co dalej + stopka */
+.dalej{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,28px);counter-reset:k}
+@media (max-width:820px){.dalej{grid-template-columns:1fr}}
+.dalej li{list-style:none;counter-increment:k;padding:26px 24px;border:1px solid var(--linia);border-radius:8px;background:linear-gradient(180deg,#1a130c,#130e09);color:var(--szary);font-size:15px}
+.dalej li::before{content:counter(k);display:block;font-family:var(--serif);font-size:44px;line-height:1;margin-bottom:12px;background:var(--zloto);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dalej strong{display:block;color:var(--krem);font-weight:600;margin-bottom:6px}
+.dalej ul{padding:0;margin:0}
+.stopka{border-top:1px solid var(--linia);padding:40px clamp(16px,4vw,48px) 56px;max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;font-size:13px;color:var(--ciemny-szary)}
+.stopka img{height:26px;width:auto}
+.stopka p{margin:0;max-width:640px}
+.stopka a{color:var(--z2)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gz" x1="0" y1="0" x2="1" y2=".35"><stop offset="0" stop-color="#a8803a"/><stop offset=".26" stop-color="#f1dea4"/><stop offset=".5" stop-color="#c9a254"/><stop offset=".72" stop-color="#f8ecc6"/><stop offset="1" stop-color="#a47c36"/></linearGradient>
+    <linearGradient id="gzc" x1="0" y1="0" x2="1" y2=".35"><stop offset="0" stop-color="#6f5120"/><stop offset=".3" stop-color="#b28a3f"/><stop offset=".55" stop-color="#8a682a"/><stop offset=".75" stop-color="#c09a4c"/><stop offset="1" stop-color="#6a4c1c"/></linearGradient>
+    <symbol id="znak" viewBox="0 0 91 100"><path fill-rule="evenodd" d="M0 0H52V61H0ZM6 6V55H46V6ZM59 13H65V74H13V68H59ZM72 26H78V87H26V81H72ZM85 39H91V100H39V94H85Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="naglowek">
+  <a class="logo" href="#start" aria-label="Czernecki, początek strony"><img src="assets/logo-czernecki.svg" alt="Czernecki" width="586" height="100"></a>
+  <nav aria-label="Sekcje"><a href="#wizytowki">Wizytówki</a><a href="#ulotki">Ulotki</a><a href="#kalendarze">Kalendarze</a><a href="#extra">Extra</a></nav>
+  <span class="plakietka">Projekt wstępny</span>
+</header>
+
+<main>
+<section class="hero" id="start">
+  <div>
+    <p class="kicker">Propozycja dla stolarni Czernecki</p>
+    <h1>Materiały, które klient <em>zatrzyma na lata</em></h1>
+    <p class="lead">Co możecie wydrukować dla swoich klientów: wizytówki, ulotki, kalendarze i kilka drobiazgów w tym samym złocie i drewnie co Wasza strona. Wszystko tutaj to mock-upy do wyboru, zanim cokolwiek pójdzie do drukarni.</p>
+    <div class="przyciski"><a class="btn btn-zloty" href="#wizytowki">Zobacz wizytówki</a><a class="btn btn-ramka" href="#kalendarze">Kalendarze 2027</a></div>
+    <ul class="hero-lista"><li>3 wizytówki</li><li>2 ulotki</li><li>3 kalendarze</li><li>5 dodatków</li></ul>
+  </div>
+  <div class="hero-scena" role="img" aria-label="Mock-up: kalendarz, ulotka i dwie wizytówki na dębowym blacie">
+    <div class="kal bez-haka hs-kal" aria-hidden="true">
+      <span class="spirala"></span>
+      <img class="kal-foto" src="assets/kalendarz/kobieta-led-noc-560.webp" alt="">
+      <div class="kal-dol"><div class="kal-mies"><b>Styczeń</b><span>2027</span></div><div class="kal-siatka" data-rok="2027" data-mies="0"></div></div>
+      <div class="kal-stopka"><img src="assets/logo-czernecki.svg" alt=""><span>883 333 083</span></div>
+    </div>
+    <div class="a5 przod hs-a5" aria-hidden="true">
+      <img class="a5-foto" src="assets/img/schody-stal-led-noc-900.webp" alt="">
+      <div class="a5-tresc">
+        <img class="a5-logo" src="assets/logo-czernecki.svg" alt="">
+        <p class="a5-kicker">Producent schodów i balustrad</p>
+        <h3>Schody drewniane na wymiar, <em>na pokolenia</em></h3>
+        <div class="a5-stopka"><span class="a5-tel zl">883 333 083</span><span class="odznaka">Pomiar 3D</span></div>
+      </div>
+    </div>
+    <span class="karta czarna hs-wiz1" aria-hidden="true"><span class="wnetrze"><span class="strona przod"><img src="assets/logo-czernecki-pelne.svg" alt=""></span></span></span>
+    <span class="karta dab hs-wiz2" aria-hidden="true"><span class="wnetrze"><span class="strona przod"><span class="cien-grawer"><span class="grawer-logo"></span></span><span class="grawer podtytul">Schody · balustrady</span></span></span></span>
+  </div>
+</section>
+
+<section class="sekcja" id="wizytowki">
+  <div class="sekcja-glowa">
+    <p class="kicker">01 · Wizytówki</p>
+    <h2>Trzy wizytówki, <em>jedna marka</em></h2>
+    <p class="lead">Najedź myszką albo dotknij wizytówki, żeby ją odwrócić. Dane kontaktowe są takie jak na stronie firmy.</p>
+  </div>
+  <div class="karty">
+    <div class="blok">
+      <div class="blat">
+        <button class="karta czarna" type="button" aria-label="Wizytówka czarna ze złotem. Kliknij, żeby odwrócić.">
+          <span class="wnetrze">
+            <span class="strona przod"><img src="assets/logo-czernecki-pelne.svg" alt="Czernecki, producent schodów i balustrad drewnianych"></span>
+            <span class="strona tyl"><span class="tyl-uklad">
+              <svg class="tyl-znak" viewBox="0 0 91 100" aria-hidden="true"><use href="#znak"/></svg>
+              <span><span class="osoba">Jakub Czernecki</span><span class="rola">Właściciel stolarni</span></span>
+              <span class="kontakt"><b>883 333 083</b> · <b>570 507 197</b><br>biuro@schody-czernecki.pl<br>schody-czernecki.pl · Kępie Zaleszańskie</span>
+            </span></span>
+          </span>
+        </button>
+      </div>
+      <div class="opis"><h3>Czarna ze złotem</h3><p>Na co dzień: dla klientów po pomiarze i na targi.</p><p class="spec">Karton czarny 700 g · złocenie na gorąco · 85 × 55 mm</p></div>
+    </div>
+    <div class="blok">
+      <div class="blat">
+        <button class="karta dab" type="button" aria-label="Wizytówka z forniru dębowego z grawerem. Kliknij, żeby odwrócić.">
+          <span class="wnetrze">
+            <span class="strona przod"><span class="cien-grawer"><span class="grawer-logo"></span></span><span class="grawer podtytul">Schody · balustrady · 30 lat</span></span>
+            <span class="strona tyl"><span class="tyl-uklad">
+              <svg class="tyl-znak" viewBox="0 0 91 100" aria-hidden="true"><use href="#znak"/></svg>
+              <span class="grawer"><span class="osoba">Jakub Czernecki</span><span class="rola">Stolarnia schodów</span></span>
+              <span class="kontakt grawer"><b>883 333 083</b><br>biuro@schody-czernecki.pl<br>schody-czernecki.pl</span>
+            </span></span>
+          </span>
+        </button>
+      </div>
+      <div class="opis"><h3>Fornir dębowy</h3><p>Prawdziwe drewno z grawerem laserowym. Takiej wizytówki nikt nie wyrzuci.</p><p class="spec">Fornir dębowy 0,6 mm na kartonie · grawer laserowy</p></div>
+    </div>
+    <div class="blok">
+      <div class="blat blat-jasny">
+        <button class="karta krem" type="button" aria-label="Wizytówka kremowa z tłoczeniem i złotymi krawędziami. Kliknij, żeby odwrócić.">
+          <span class="wnetrze">
+            <span class="strona przod"><span class="tloczenie"><span></span></span><img src="assets/logo-czernecki-na-jasne.svg" alt="Czernecki"></span>
+            <span class="strona tyl"><span class="tyl-uklad">
+              <svg class="tyl-znak" viewBox="0 0 91 100" aria-hidden="true"><use href="#znak"/></svg>
+              <span><span class="osoba">Jakub Czernecki</span><span class="rola">Właściciel stolarni</span></span>
+              <span class="kontakt"><b>883 333 083</b> · <b>570 507 197</b><br>biuro@schody-czernecki.pl<br>schody-czernecki.pl</span>
+            </span></span>
+          </span>
+        </button>
+      </div>
+      <div class="opis"><h3>Kremowa, złote krawędzie</h3><p>Elegancka, do ofert dla architektów i inwestorów.</p><p class="spec">Bawełna 600 g · ślepe tłoczenie · barwione złote krawędzie</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sekcja" id="ulotki">
+  <div class="sekcja-glowa">
+    <p class="kicker">02 · Ulotki</p>
+    <h2>Ulotka A5 <em>i składanka DL</em></h2>
+    <p class="lead">A5 do zostawienia u klienta po pomiarze, DL do stojaków w składach drewna, salonach podłóg i u deweloperów.</p>
+  </div>
+  <div class="ulotki">
+    <div class="blok">
+      <div class="a5-para" role="img" aria-label="Mock-up ulotki A5: przód i tył">
+        <div class="a5 przod">
+          <img class="a5-foto" src="assets/img/schody-stal-led-noc-900.webp" alt="" loading="lazy">
+          <div class="a5-tresc">
+            <img class="a5-logo" src="assets/logo-czernecki.svg" alt="">
+            <p class="a5-kicker">Producent schodów i balustrad drewnianych</p>
+            <h3>Schody drewniane na wymiar, <em>na pokolenia</em></h3>
+            <ul><li>Pomiar laserowy 3D w sześciu województwach</li><li>Projekt i wycena bezpłatnie</li><li>Własna suszarnia, CNC i lakiernia</li></ul>
+            <div class="a5-stopka"><span class="a5-tel zl">883 333 083</span><span class="odznaka">30+ lat</span></div>
+          </div>
+        </div>
+        <div class="a5 tyl"><div class="a5-wew">
+          <h4>Cztery rodzaje <em>stopni</em></h4>
+          <div class="a5-siatka">
+            <figure><img src="assets/img/stopnie-klasyczne-biale-podstopnie-800.webp" alt="" loading="lazy"><figcaption>Klasyczne <b>od 158 zł</b></figcaption></figure>
+            <figure><img src="assets/img/schody-dywanowe-jesion-800.webp" alt="" loading="lazy"><figcaption>Dywanowe <b>od 260 zł</b></figcaption></figure>
+            <figure><img src="assets/img/schody-polkowe-led-800.webp" alt="" loading="lazy"><figcaption>Półkowe <b>od 375 zł</b></figcaption></figure>
+            <figure><img src="assets/img/schody-stalowe-drewniane-stopnie-800.webp" alt="" loading="lazy"><figcaption>Na stal <b>wycena</b></figcaption></figure>
+          </div>
+          <div class="kroki"><div><span>1</span>pomiar 3D</div><div><span>2</span>projekt</div><div><span>3</span>produkcja</div><div><span>4</span>dostawa</div></div>
+          <div class="a5-kontakt"><span class="qr" aria-hidden="true"></span><span><span class="a5-tel zl">883 333 083</span>570 507 197<br>schody-czernecki.pl<br>Kod QR: konfigurator schodów</span></div>
+        </div></div>
+      </div>
+      <div class="opis"><h3>Ulotka A5, dwustronna</h3><p>Przód: schody i trzy powody. Tył: cztery rodzaje stopni z cenami „od”, kroki i kod QR do konfiguratora na stronie.</p><p class="spec">A5 · kreda mat 350 g · lakier UV wybiórczo na złocie</p></div>
+    </div>
+    <div class="blok">
+      <div class="dl" role="img" aria-label="Mock-up składanki DL rozłożonej na trzy części">
+        <div class="dl-panel"><div class="dl-wew">
+          <img class="dl-logo" src="assets/logo-czernecki-na-jasne.svg" alt="">
+          <h4>Od pomiaru <em>po dostawę</em></h4>
+          <img src="assets/img/wiz-pomiar-laserowy-800.webp" alt="" loading="lazy">
+          <div class="krok"><b>1</b><div><strong>Pomiar laserowy 3D</strong><span>200 zł, z próbkami stopni i kolorów</span></div></div>
+        </div></div>
+        <div class="dl-panel"><div class="dl-wew">
+          <div class="krok"><b>2</b><div><strong>Projekt i wycena</strong><span>Bezpłatnie, z doradztwem</span></div></div>
+          <img src="assets/img/obrobka-stopnia-cnc-800.webp" alt="" loading="lazy">
+          <div class="krok"><b>3</b><div><strong>Suszarnia i CNC</strong><span>Sezonowane drewno, centrum Format4</span></div></div>
+          <div class="krok"><b>4</b><div><strong>Własna lakiernia</strong><span>Kolor pod podłogę, drzwi lub meble</span></div></div>
+        </div></div>
+        <div class="dl-panel"><div class="dl-wew">
+          <img src="assets/img/schody-dywanowe-salon-800.webp" alt="" loading="lazy">
+          <div class="krok"><b>5</b><div><strong>Dostawa</strong><span>Własnym transportem, z poradą przy montażu</span></div></div>
+          <div class="dl-kontakt"><span class="a5-tel">883 333 083</span>570 507 197<br>schody-czernecki.pl<br>Kępie Zaleszańskie</div>
+        </div></div>
+      </div>
+      <div class="opis"><h3>Składanka DL</h3><p>Pięć kroków od pomiaru po dostawę, z ceną pomiaru i kontaktem na ostatniej stronie.</p><p class="spec">A4 składane do DL (99 × 210 mm) · papier naturalny 170 g</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sekcja" id="kalendarze">
+  <div class="sekcja-glowa">
+    <p class="kicker">03 · Kalendarze 2027</p>
+    <h2>Wasze schody <em>w roli głównej</em></h2>
+    <p class="lead">Zdjęcia zrobiło AI na prawdziwych schodach z Waszych realizacji, dokładając ludzi i psa. Do wyboru jeden motyw na 12 miesięcy albo mieszanka. Kliknij miniaturę, żeby zmienić miesiąc.</p>
+  </div>
+  <div class="kalendarze">
+    <div class="blok kal-blok">
+      <div class="sciana">
+        <figure class="kal">
+          <span class="spirala" aria-hidden="true"></span>
+          <img class="kal-foto" src="assets/kalendarz/kobieta-led-noc-1100.webp" alt="Zdjęcie AI: kobieta w bordowej sukni na schodach z oświetleniem LED" loading="lazy">
+          <span class="ai">zdjęcie AI</span>
+          <div class="kal-dol"><div class="kal-mies"><b>Styczeń</b><span>2027</span><small>Elegancja na schodach</small></div><div class="kal-siatka" data-rok="2027" data-mies="0"></div></div>
+          <div class="kal-stopka"><img src="assets/logo-czernecki.svg" alt="Czernecki"><span>883 333 083 · schody-czernecki.pl</span></div>
+        </figure>
+      </div>
+      <div class="miniatury">
+        <button class="mini" type="button" aria-pressed="true" data-foto="assets/kalendarz/kobieta-led-noc-1100.webp" data-mies="0" data-alt="Zdjęcie AI: kobieta w bordowej sukni na schodach z oświetleniem LED"><img src="assets/kalendarz/kobieta-led-noc-560.webp" alt="" loading="lazy">Styczeń</button>
+        <button class="mini" type="button" aria-pressed="false" data-foto="assets/kalendarz/kobieta-polkowe-led-1100.webp" data-mies="4" data-alt="Zdjęcie AI: kobieta w zielonej sukni schodzi po schodach półkowych"><img src="assets/kalendarz/kobieta-polkowe-led-560.webp" alt="" loading="lazy">Maj</button>
+      </div>
+      <div class="opis"><h3>Elegancja</h3><p>Kobieta na schodach: wieczorne światło LED, suknia, spokój. Dla klientów z nowymi domami.</p></div>
+    </div>
+    <div class="blok kal-blok">
+      <div class="sciana">
+        <figure class="kal">
+          <span class="spirala" aria-hidden="true"></span>
+          <img class="kal-foto" src="assets/kalendarz/dzieci-balustrada-1100.webp" alt="Zdjęcie AI: dwoje dzieci zagląda między białe tralki balustrady" loading="lazy">
+          <span class="ai">zdjęcie AI</span>
+          <div class="kal-dol"><div class="kal-mies"><b>Czerwiec</b><span>2027</span><small>Rodzina na schodach</small></div><div class="kal-siatka" data-rok="2027" data-mies="5"></div></div>
+          <div class="kal-stopka"><img src="assets/logo-czernecki.svg" alt="Czernecki"><span>883 333 083 · schody-czernecki.pl</span></div>
+        </figure>
+      </div>
+      <div class="miniatury">
+        <button class="mini" type="button" aria-pressed="true" data-foto="assets/kalendarz/dzieci-balustrada-1100.webp" data-mies="5" data-alt="Zdjęcie AI: dwoje dzieci zagląda między białe tralki balustrady"><img src="assets/kalendarz/dzieci-balustrada-560.webp" alt="" loading="lazy">Czerwiec</button>
+        <button class="mini" type="button" aria-pressed="false" data-foto="assets/kalendarz/dzieci-ksiazka-1100.webp" data-mies="8" data-alt="Zdjęcie AI: dwoje dzieci czyta książkę na dębowych schodach"><img src="assets/kalendarz/dzieci-ksiazka-560.webp" alt="" loading="lazy">Wrzesień</button>
+      </div>
+      <div class="opis"><h3>Rodzina</h3><p>Dzieci na schodach: książka, zabawa, śmiech. Schody jako serce domu.</p></div>
+    </div>
+    <div class="blok kal-blok">
+      <div class="sciana">
+        <figure class="kal">
+          <span class="spirala" aria-hidden="true"></span>
+          <img class="kal-foto" src="assets/kalendarz/samojed-schody-1100.webp" alt="Zdjęcie AI: biały samojed leży na dębowych schodach" loading="lazy">
+          <span class="ai">zdjęcie AI</span>
+          <div class="kal-dol"><div class="kal-mies"><b>Luty</b><span>2027</span><small>Samojed na schodach</small></div><div class="kal-siatka" data-rok="2027" data-mies="1"></div></div>
+          <div class="kal-stopka"><img src="assets/logo-czernecki.svg" alt="Czernecki"><span>883 333 083 · schody-czernecki.pl</span></div>
+        </figure>
+      </div>
+      <div class="miniatury">
+        <button class="mini" type="button" aria-pressed="true" data-foto="assets/kalendarz/samojed-schody-1100.webp" data-mies="1" data-alt="Zdjęcie AI: biały samojed leży na dębowych schodach"><img src="assets/kalendarz/samojed-schody-560.webp" alt="" loading="lazy">Luty</button>
+        <button class="mini" type="button" aria-pressed="false" data-foto="assets/kalendarz/samojed-szczeniak-grudzien-1100.webp" data-mies="11" data-alt="Zdjęcie AI: szczeniak samojeda z czerwoną kokardą na schodach"><img src="assets/kalendarz/samojed-szczeniak-grudzien-560.webp" alt="" loading="lazy">Grudzień</button>
+      </div>
+      <div class="opis"><h3>Samojed</h3><p>Biały samojed na drewnie. Taki kalendarz wisi na ścianie cały rok, a nie trafia do szuflady.</p></div>
+    </div>
+  </div>
+  <p class="kal-uwaga">A3 (297 × 420 mm) · 13 kart · spirala z wieszakiem · papier 250 g · niedziele i święta złotem. Na każdym zdjęciu są prawdziwe schody z realizacji, a osoby i pies zostały wygenerowane przez AI.</p>
+</section>
+
+<section class="sekcja" id="extra">
+  <div class="sekcja-glowa">
+    <p class="kicker">04 · Coś ekstra</p>
+    <h2>Drobiazgi, których <em>nie ma konkurencja</em></h2>
+    <p class="lead">Dla klienta po montażu i dla tych, którzy przyjdą z polecenia.</p>
+  </div>
+  <div class="extra-siatka">
+    <article class="extra szeroka">
+      <div class="scena" role="img" aria-label="Mock-up paszportu schodów: okładka i rozkładówka">
+        <div class="otwarty">
+          <div class="str lewa"><h5>Twoje schody</h5><dl><dt>Gatunek</dt><dd>Dąb</dd><dt>Kolor</dt><dd>Dąb naturalny</dd><dt>Stopnie</dt><dd>15, dywanowe</dd><dt>Produkcja</dt><dd>marzec 2027</dd><dt>Numer</dt><dd>2027/014</dd></dl><div class="podpis">Jakub Czernecki</div></div>
+          <div class="str prawa"><h5>Jak dbać</h5><ul><li>Na sucho miękką szczotką</li><li>Na mokro tylko wilgotną ściereczką</li><li>Wilgotność w domu 40–60%</li><li>Odnowienie lakieru po kilku latach</li></ul></div>
+        </div>
+        <div class="paszport"><div class="psz-wew"><svg class="znak" viewBox="0 0 91 100" aria-hidden="true"><use href="#znak"/></svg><b>Paszport<br>schodów</b><span>2027/014</span></div></div>
+      </div>
+      <div class="opis"><h3>Paszport schodów</h3><p>Książeczka, którą klient dostaje po montażu: z czego są schody, kiedy powstały, kto je zrobił i jak o nie dbać. Zostaje w domu na pokolenia.</p><p class="spec">B6 · okładka skóropodobna ze złoceniem · numer schodów</p></div>
+    </article>
+    <article class="extra szeroka">
+      <div class="scena scena-dab" role="img" aria-label="Mock-up mosiężnej tabliczki z grawerem na dębowym stopniu">
+        <div class="tabliczka"><i></i><i></i><i></i><i></i><div class="tab-wew"><svg class="znak" viewBox="0 0 91 100" aria-hidden="true"><use href="#znak"/></svg><div><b>CZERNECKI</b><small>Wykonane ręcznie · 2027 · nr 014</small></div></div></div>
+      </div>
+      <div class="opis"><h3>Tabliczka sygnaturowa</h3><p>Mała mosiężna plakietka na ostatnim stopniu albo słupku balustrady. Jak podpis mistrza na meblu.</p><p class="spec">Mosiądz szczotkowany 60 × 20 mm · grawer · numer z paszportu</p></div>
+    </article>
+    <article class="extra">
+      <div class="scena" role="img" aria-label="Mock-up bonu na pomiar w kopercie ze złotą wyściółką">
+        <div class="koperta"></div>
+        <div class="bon"><div class="bon-wew"><span class="kick">Bon podarunkowy</span><b>Pomiar laserowy 3D</b><span class="wartosc zl">200 zł</span><span class="dla">od znajomych, którzy mają już nasze schody</span></div></div>
+      </div>
+      <div class="opis"><h3>Bon na pomiar 3D</h3><p>Klient daje go znajomym: oni mają pomiar za darmo, Wy macie polecenie.</p><p class="spec">85 × 55 mm · koperta ze złotą wyściółką</p></div>
+    </article>
+    <article class="extra">
+      <div class="scena" role="img" aria-label="Mock-up dębowej skrzynki z czterema próbkami kolorów">
+        <div class="skrzynka"><div class="skr-wew"><div class="naz"><svg viewBox="0 0 91 100" aria-hidden="true"><use href="#znak"/></svg>Wzornik kolorów</div><div class="probka"><span>Dąb<br>naturalny</span></div><div class="probka p2"><span>Dąb<br>słoneczny</span></div><div class="probka p3"><span>Dąb<br>orzech</span></div><div class="probka p4"><span>Dąb<br>czarny</span></div></div></div>
+      </div>
+      <div class="opis"><h3>Wzornik w dębowej skrzynce</h3><p>Próbki czterech kolorów na pomiar. Skrzynka z grawerem robi wrażenie już w drzwiach.</p><p class="spec">Dąb · 4 próbki · grawer na wieku</p></div>
+    </article>
+    <article class="extra">
+      <div class="scena" role="img" aria-label="Mock-up kalendarza na biurko w dębowej podstawce">
+        <div class="biurkowy">
+          <div class="kartka"><img src="assets/kalendarz/samojed-schody-560.webp" alt="" loading="lazy"><div class="kartka-dol"><b>Luty 2027</b><div class="kal-siatka mala" data-rok="2027" data-mies="1"></div></div></div>
+          <div class="podstawka"><span class="cien-grawer"><span class="grawer-logo"></span></span></div>
+        </div>
+      </div>
+      <div class="opis"><h3>Kalendarz w dębowej podstawce</h3><p>Podstawka z resztek drewna po stopniach, z kalendarzem 2027. Prezent dla architektów i stałych klientów.</p><p class="spec">210 × 100 mm · lity dąb z grawerem</p></div>
+    </article>
+  </div>
+</section>
+
+<section class="sekcja" id="dalej">
+  <div class="sekcja-glowa">
+    <p class="kicker">Co dalej</p>
+    <h2>Od mock-upu <em>do drukarni</em></h2>
+  </div>
+  <ul class="dalej">
+    <li><strong>Wybór</strong>Wybieracie wizytówki, ulotkę i motyw kalendarza. Możecie też mieszać wzory.</li>
+    <li><strong>Pliki do druku</strong>CMYK, spady 3 mm, złocenie i tłoczenie na osobnych warstwach. Do kalendarza 12 zdjęć w jednym motywie.</li>
+    <li><strong>Druk i dostawa</strong>Wizytówki i ulotki od ręki, kalendarze na sezon 2027, dodatki według nakładu.</li>
+  </ul>
+</section>
+</main>
+
+<footer class="stopka">
+  <img src="assets/logo-czernecki.svg" alt="Czernecki">
+  <p>Wersja pokazowa z projektami wstępnymi, grudzień 2026. Zdjęcia w kalendarzach wygenerowało AI na podstawie zdjęć realizacji: osoby i pies nie są prawdziwi. Zobacz też <a href="https://pawel202685.github.io/schody-czernecki-pokaz/">projekt strony internetowej</a>.</p>
+</footer>
+
+<script>
+(function(){
+  var MIES=["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Październik","Listopad","Grudzień"];
+  var SW={"2027-01-01":"Nowy Rok","2027-01-06":"Trzech Króli","2027-03-28":"Wielkanoc","2027-03-29":"Poniedziałek Wielkanocny","2027-05-01":"Święto Pracy","2027-05-03":"Święto Konstytucji 3 Maja","2027-05-16":"Zielone Świątki","2027-05-27":"Boże Ciało","2027-08-15":"Wniebowzięcie NMP","2027-11-01":"Wszystkich Świętych","2027-11-11":"Święto Niepodległości","2027-12-24":"Wigilia","2027-12-25":"Boże Narodzenie","2027-12-26":"Drugi dzień świąt"};
+  function p2(n){return (n<10?"0":"")+n}
+  function siatka(el){
+    var y=+el.dataset.rok,m=+el.dataset.mies,off=(new Date(y,m,1).getDay()+6)%7,dni=new Date(y,m+1,0).getDate();
+    var h='<div class="dni-tyg"><i>pn</i><i>wt</i><i>śr</i><i>cz</i><i>pt</i><i>so</i><i>nd</i></div><div class="dni">';
+    for(var i=0;i<off;i++)h+='<i></i>';
+    for(var d=1;d<=dni;d++){var dow=(off+d-1)%7,s=SW[y+"-"+p2(m+1)+"-"+p2(d)];h+='<i class="'+(s?"sw":dow===6?"nd":"")+'"'+(s?' title="'+s+'"':"")+">"+d+"</i>"}
+    el.innerHTML=h+"</div>";
+  }
+  document.querySelectorAll(".kal-siatka").forEach(siatka);
+  document.querySelectorAll(".kal-blok").forEach(function(b){
+    var img=b.querySelector(".kal-foto"),nm=b.querySelector(".kal-mies b"),s=b.querySelector(".kal-siatka");
+    b.querySelectorAll(".mini").forEach(function(btn){btn.addEventListener("click",function(){
+      b.querySelectorAll(".mini").forEach(function(x){x.setAttribute("aria-pressed",x===btn?"true":"false")});
+      img.src=btn.dataset.foto;img.alt=btn.dataset.alt;nm.textContent=MIES[+btn.dataset.mies];s.dataset.mies=btn.dataset.mies;siatka(s);
+    })});
+  });
+  document.querySelectorAll("button.karta").forEach(function(k){k.addEventListener("click",function(){k.classList.toggle("odwrocona")})});
+  document.querySelectorAll(".qr").forEach(function(q){
+    var N=25,st=11,d="";function r(){st=(st*16807)%2147483647;return st/2147483647}
+    function f(x,y){d+="M"+x+" "+y+"h7v7h-7zM"+(x+1)+" "+(y+1)+"v5h5v-5zM"+(x+2)+" "+(y+2)+"h3v3h-3z"}
+    f(0,0);f(N-7,0);f(0,N-7);
+    for(var y=0;y<N;y++)for(var x=0;x<N;x++){var w=(x<8&&y<8)||(x>=N-8&&y<8)||(x<8&&y>=N-8);if(!w&&r()<.47)d+="M"+x+" "+y+"h1v1h-1z"}
+    q.innerHTML='<svg viewBox="0 0 '+N+' '+N+'" shape-rendering="crispEdges"><path fill-rule="evenodd" fill="#15100b" d="'+d+'"/></svg>';
+  });
+})();
+</script>
+</body>
+</html>
